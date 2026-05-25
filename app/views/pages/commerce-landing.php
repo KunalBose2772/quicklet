@@ -1,3 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quicklet - Commerce Teacher Toolkit (Digital Edition)</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Main Custom CSS of the Quicklet Site -->
+    <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+
+    <!-- ==========================================
+       SITE HEADER (Quicklet Theme Navigation)
+       ========================================== -->
+    <header class="site-header">
+        <div class="header-left-purple"></div>
+        
+        <div class="header-logo-area">
+            <a href="/Quicklet/" class="logo-link">
+                <img src="assets/images/logo/quicklet-logo.png" alt="Quicklet Logo" class="logo-img">
+            </a>
+        </div>
+        
+        <div class="header-right-purple">
+            <nav class="header-nav">
+                <a href="/Quicklet/" class="nav-link">Home</a>
+                <a href="/Quicklet/about" class="nav-link">About</a>
+                <div class="nav-item-dropdown">
+                    <a href="#" class="nav-link active-dropdown">
+                        Our Editable Content
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </a>
+                </div>
+                <a href="/Quicklet/contact" class="nav-link">Contact Us</a>
+                <a href="/Quicklet/test-series" class="nav-link">Test Series</a>
+            </nav>
+            
+            <div class="header-cart-area">
+                <a href="/Quicklet/cart" class="cart-btn desktop-cart">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <path d="M16 10a4 4 0 0 1-8 0"></path>
+                    </svg>
+                    <span class="cart-badge">0</span>
+                </a>
+                
+                <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Off-Canvas Mobile Menu -->
+    <div class="mobile-offcanvas" id="mobileMenu">
+        <div class="offcanvas-header">
+            <img src="assets/images/logo/quicklet-logo.png" alt="Quicklet Logo" class="offcanvas-logo">
+            <button class="close-menu-btn" onclick="toggleMobileMenu()">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+        </div>
+        <nav class="offcanvas-nav">
+            <a href="/Quicklet/" class="offcanvas-link">Home</a>
+            <a href="/Quicklet/about" class="offcanvas-link">About</a>
+            <a href="#" class="offcanvas-link" style="color: #00d27a;">Our Editable Content</a>
+            <a href="/Quicklet/contact" class="offcanvas-link">Contact Us</a>
+            <a href="/Quicklet/test-series" class="offcanvas-link">Test Series</a>
+        </nav>
+    </div>
+
+    <!-- === WORDPRESS COPY START === -->
     <div id="quicklet-commerce-lp">
         
         <!-- ==========================================
@@ -184,7 +274,7 @@
                                 <!-- Left: Folder summary & preview image -->
                                 <div class="ql-viewer-details">
                                     <div class="ql-viewer-banner-box">
-                                        <img src="../assets/images/commerce_ppt_showcase.png" id="ql-folder-preview-img" alt="Folder Showcase" class="ql-viewer-banner">
+                                        <img src="assets/images/commerce_ppt_showcase.png" id="ql-folder-preview-img" alt="Folder Showcase" class="ql-viewer-banner">
                                     </div>
                                     <h3 class="ql-viewer-title" id="ql-folder-title">PowerPoint Slides for Classroom Lectures</h3>
                                     <p class="ql-viewer-desc" id="ql-folder-desc">Beautiful, animated slide presentations mapped chapter-by-chapter to keep students glued to the screen. Easily editable in Microsoft PowerPoint.</p>
@@ -552,7 +642,7 @@
                     <div class="ql-faq-video-wrapper ql-animate ql-delay-2">
                         <div class="ql-reel-frame">
                             <div class="ql-reel-notch"></div>
-                            <video class="ql-reel-player" src="../assets/videos/commerce.mp4" controls preload="metadata" playsinline loop></video>
+                            <video class="ql-reel-player" src="assets/videos/commerce.mp4" controls preload="metadata" playsinline loop></video>
                         </div>
                     </div>
                 </div>
@@ -1005,6 +1095,78 @@
     <!-- === WORDPRESS COPY END === -->
 
     <!-- ==========================================
+       SITE FOOTER (Quicklet Theme Footer)
+       ========================================== -->
+    <footer class="site-footer">
+        <div class="footer-top">
+            <div class="footer-container">
+                <div class="footer-row">
+                    
+                    <div class="footer-col footer-col-1">
+                        <img src="assets/images/logo/quicklet-logo.png" alt="Quicklet Logo" class="footer-logo">
+                        <p class="footer-desc">Quicklet Education provides customizable, smart booklets and digital learning tools, offering educators worldwide fully editable resources like study materials, mind maps, and question banks.</p>
+                    </div>
+                    
+                    <div class="footer-col footer-col-2">
+                        <div class="footer-heading-box footer-heading-red">
+                            <h3>Our Editable Content</h3>
+                        </div>
+                        <ul class="footer-links">
+                            <li><a href="#">ALL IN ONE COLOUR SMART BOOKLETS</a></li>
+                            <li><a href="#">NEET COLOUR SMART BOOKLETS</a></li>
+                            <li><a href="#">QUESTION BANKS</a></li>
+                            <li><a href="#">FOUNDATION CONTENT</a></li>
+                            <li><a href="#">DIGITAL PPT SLIDES</a></li>
+                            <li><a href="#">ANIMATION VIDEOS</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-col footer-col-3">
+                        <div class="footer-heading-box footer-heading-blue">
+                            <h3>Contact Us</h3>
+                        </div>
+                        <ul class="footer-contact-list">
+                            <li>
+                                <i class="fas fa-phone-alt footer-icon"></i>
+                                <span>+91-91636-81973</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-envelope-open-text footer-icon"></i>
+                                <span>quicklet.co.in@gmail.com</span>
+                            </li>
+                        </ul>
+                        
+                        <div class="footer-social-wrap">
+                            <h4 class="footer-social-heading">Follow us on social media</h4>
+                            <div class="footer-social-icons">
+                                <a href="#" aria-label="Facebook" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                                <a href="#" aria-label="Instagram" class="social-icon"><i class="fab fa-instagram"></i></a>
+                                <a href="#" aria-label="YouTube" class="social-icon"><i class="fab fa-youtube"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="footer-container">
+                <div class="footer-bottom-flex">
+                    <ul class="footer-bottom-links">
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Term Conditions</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                    <div class="footer-copyright">
+                        &copy; 2025 Quicklet Education Pvt. Ltd.. All Right Reserved.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==========================================
        SCOPED INLINE STYLING SYSTEM FOR LANDING PAGE CONTAINER
        ========================================== -->
     <style>
@@ -1118,7 +1280,7 @@
        --------------------------------- */
     #quicklet-commerce-lp .ql-hero {
         background-color: var(--bg-dark-mesh);
-        background-image: url('../assets/images/hero/hero-bg.png');
+        background-image: url('assets/images/hero/hero-bg.png');
         background-repeat: repeat;
         color: #ffffff;
         padding: 90px 0 180px 0; /* Clear waves bottom divider */
@@ -2442,25 +2604,25 @@
         pointer-events: none;
     }
 
-    #quicklet-commerce-lp .ql-cta-title { font-size: 2.2rem; line-height: 1.25; margin-bottom: 20px; font-weight: 800; }
-    #quicklet-commerce-lp .ql-cta-desc { font-size: 1rem; color: #cbd5e1; max-width: 700px; margin: 0 auto 30px auto; line-height: 1.6; }
+    #quicklet-commerce-lp .ql-cta-title { font-size: 2.1rem; line-height: 1.25; margin-bottom: 20px; font-weight: 800; letter-spacing: -0.5px; }
+    #quicklet-commerce-lp .ql-cta-desc { font-size: 1rem; color: #cbd5e1; max-width: 700px; margin: 0 auto 40px auto; line-height: 1.6; }
 
     #quicklet-commerce-lp .ql-alert-box {
         background-color: rgba(245, 158, 11, 0.05);
         border: 1px solid rgba(245, 158, 11, 0.2);
-        padding: 16px 24px;
+        padding: 14px 24px;
         border-radius: 12px;
         max-width: 680px;
-        margin: 0 auto 40px auto;
+        margin: 0 auto 35px auto;
         display: flex;
         align-items: center;
         gap: 15px;
         text-align: left;
     }
 
-    #quicklet-commerce-lp .ql-alert-icon { font-size: 1.3rem; color: var(--color-warning); }
-    #quicklet-commerce-lp .ql-alert-text { font-size: 0.9rem; color: var(--color-warning); line-height: 1.5; }
-    #quicklet-commerce-lp .ql-cta-buttons { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; margin-bottom: 30px; }
+    #quicklet-commerce-lp .ql-alert-icon { font-size: 1.2rem; color: var(--color-warning); }
+    #quicklet-commerce-lp .ql-alert-text { font-size: 0.85rem; color: var(--color-warning); line-height: 1.5; }
+    #quicklet-commerce-lp .ql-cta-buttons { display: flex; flex-wrap: wrap; justify-content: center; gap: 15px; margin-bottom: 30px; }
 
     #quicklet-commerce-lp .ql-whatsapp-btn {
         display: inline-flex;
@@ -2480,9 +2642,9 @@
     }
 
     #quicklet-commerce-lp .ql-whatsapp-btn:hover { background-color: #1ebd58; transform: translateY(-2px); box-shadow: 0 12px 30px rgba(37, 211, 102, 0.45); }
-    #quicklet-commerce-lp .ql-btn-large { padding: 14px 24px; font-size: 0.95rem; white-space: nowrap; }
-    #quicklet-commerce-lp .ql-cta-direct { font-size: 0.9rem; color: #cbd5e1; }
-    #quicklet-commerce-lp .ql-cta-phone { font-size: 1.1rem; font-weight: 700; color: var(--color-warning); text-decoration: none; margin-left: 10px; border-bottom: 1.5px dashed var(--color-warning); }
+    #quicklet-commerce-lp .ql-btn-large { padding: 14px 28px; font-size: 0.95rem; font-weight: 700; }
+    #quicklet-commerce-lp .ql-cta-direct { font-size: 0.85rem; color: #cbd5e1; }
+    #quicklet-commerce-lp .ql-cta-phone { font-size: 1.05rem; font-weight: 700; color: var(--color-warning); text-decoration: none; margin-left: 8px; border-bottom: 1.5px dashed var(--color-warning); }
     #quicklet-commerce-lp .ql-cta-phone:hover { color: white; border-color: white; }
 
     /* ---------------------------------
@@ -2614,9 +2776,7 @@
         #quicklet-commerce-lp .ql-hero-title { font-size: 1.8rem; }
         #quicklet-commerce-lp .ql-hero-actions { flex-direction: column; }
         #quicklet-commerce-lp .ql-main-btn, #quicklet-commerce-lp .ql-outline-btn, #quicklet-commerce-lp .ql-whatsapp-btn { width: 100%; justify-content: center; }
-        #quicklet-commerce-lp .ql-btn-large { font-size: 0.85rem; padding: 12px 16px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
         #quicklet-commerce-lp .ql-cta-box { padding: 40px 20px; }
-        #quicklet-commerce-lp .ql-cta-title { font-size: 1.8rem; }
         #quicklet-commerce-lp .ql-alert-box { flex-direction: column; text-align: center; }
         #quicklet-commerce-lp .ql-block-title { font-size: 1.6rem; font-weight: 700; }
         #quicklet-commerce-lp .ql-quiz-section-title { font-size: 1.5rem; }
@@ -2879,7 +3039,7 @@
             title: "Folder 1: PowerPoint Presentation Slides",
             desc: "Beautiful, animation-based slides designed for projector and flat-panel classroom teaching. Fully covers theoretical ledger entries, charts, and concepts.",
             size: "1.2 GB • 42 Files Included",
-            previewImg: "../assets/images/commerce_ppt_showcase.png",
+            previewImg: "assets/images/commerce_ppt_showcase.png",
             path: "Root / 01_PowerPoint_Slides",
             ctaText: "Get Folder 1 Samples (WhatsApp)",
             ctaLink: "https://wa.me/9163681973?text=Hi,%20I%20want%20to%20see%20samples%20for%20Folder%201:%20Commerce%20PPTs%20and%20Tests.",
@@ -2895,7 +3055,7 @@
             title: "Folder 2: Revision & Study Notes",
             desc: "Detailed chapter-wise notes compiled in dual languages (English & Hindi Medium). Formatted neatly in MS Word so you can edit all explanations.",
             size: "680 MB • 36 Booklets",
-            previewImg: "../assets/images/commerce_notes_showcase.png",
+            previewImg: "assets/images/commerce_notes_showcase.png",
             path: "Root / 02_Study_Notes",
             ctaText: "Get Folder 2 Samples (WhatsApp)",
             ctaLink: "https://wa.me/9163681973?text=Hi,%20I%20want%20to%20see%20samples%20for%20Folder%202:%20Commerce%20Study%20Notes.",
@@ -2910,7 +3070,7 @@
             title: "Folder 3: Animated Concept Videos",
             desc: "HD animated content to visualize complex curves and regulations (e.g. Demand elasticity curve, balance sheets flow, partner ratio distribution).",
             size: "4.8 GB • 24 HD Videos",
-            previewImg: "../assets/images/commerce_videos_showcase.png",
+            previewImg: "assets/images/commerce_videos_showcase.png",
             path: "Root / 03_Concept_Videos",
             ctaText: "Get Folder 3 Samples (WhatsApp)",
             ctaLink: "https://wa.me/9163681973?text=Hi,%20I%20want%20to%20see%20samples%20for%20Folder%203:%20Animated%20Concept%20Videos.",
@@ -2925,7 +3085,7 @@
             title: "Folder 4: MCQ Pools & DPPs",
             desc: "Extensive arrays of objective type questions, true/false, fill-in-the-blanks, and Daily Practice Papers with full answer explanations.",
             size: "820 MB • 50 Topic Packs",
-            previewImg: "../assets/images/commerce_mcq_showcase.png",
+            previewImg: "assets/images/commerce_mcq_showcase.png",
             path: "Root / 04_MCQ_DPPs",
             ctaText: "Get Folder 4 Samples (WhatsApp)",
             ctaLink: "https://wa.me/9163681973?text=Hi,%20I%20want%20to%20see%20samples%20for%20Folder%204:%20Commerce%20MCQs.",
@@ -2939,7 +3099,7 @@
             title: "Folder 5: Worksheets & Full Test Papers",
             desc: "Print-ready evaluation sheets and full 3-hour Board mock test papers, complete with solution keys and marking criteria templates.",
             size: "940 MB • 30 Test Templates",
-            previewImg: "../assets/images/commerce_worksheet_showcase.png",
+            previewImg: "assets/images/commerce_worksheet_showcase.png",
             path: "Root / 05_Worksheets_Tests",
             ctaText: "Get Folder 5 Samples (WhatsApp)",
             ctaLink: "https://wa.me/9163681973?text=Hi,%20I%20want%20to%20see%20samples%20for%20Folder%205:%20Worksheets%20and%20Test%20Papers.",
@@ -3137,3 +3297,5 @@ Please send me the purchase details and invoice link.`;
         calculateSavings(3);
     });
     </script>
+</body>
+</html>
